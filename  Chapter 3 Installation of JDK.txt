@@ -1,0 +1,18 @@
+We install SDK+ Homebrew
+Homebrew for installing JDK
+
+Entire Course we will be using Intellij
+
+Java installation in Mac OS
+SDK Man
+curl -s "https://get.sdkman.io" | bash
+Initialize SDKMAN!: After the script finishes, load the tool into your current terminal session:
+
+source "$HOME/.sdkman/bin/sdkman-init.sh"
+
+$:SDK help
+$:SDK list java
+$: SDK use java 21.0.2- oracle
+
+
+
