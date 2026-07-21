@@ -1,0 +1,9 @@
+James Gosling Founder of Java
+Build for embedded system in VCrs etc
+Sun Microsystems 
+Java is heavily used for Server Side Application 
+Java is known as Object Oriented Languages
+we are defining problems in terms of objects that encapsulates data and behaviour 
+For example we are writing a code that track companies, company name, sector operates in and some behaviour of company 
+Certainly bwe are modelling or creating objects that represent  concepts of  company and examples of data that would pertain to a company would be the number of employees  that we model into objects the ability for company objects to calculate various performance metrics of financial data or implement various HR activities 
+So lot of we are learning in the course with various  techniques and capabilities 
